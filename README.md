@@ -87,6 +87,4 @@ The current configuration is intended for controlled testing. The public reposit
 A Terraform example is available in [`deploy/terraform-gcp/`](deploy/terraform-gcp/). It provisions one Debian VM in the existing `default` VPC. A tag-scoped IPv4 allowlist admits SSH and HTTP/HTTPS only from a user-supplied workstation `/32`; MQTT is closed by default and can optionally be allowed from a separate ESP32 egress `/32` after broker hardening. All other IPv4 ingress to that tagged VM is denied. Nginx Proxy Manager administration port 81 stays bound to VM loopback and is accessed through an SSH tunnel. See the [Terraform deployment guide](deploy/terraform-gcp/README.md) before applying.
 
 
-## Publishing this repository
 
-See the [GitHub publishing guide](docs/10-github-publishing-guide.md) for the repository setup, image placement, first commit, privacy review, and publication checklist. Private handoff notes and prompts are intentionally excluded from the public repository.
