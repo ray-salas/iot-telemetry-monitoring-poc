@@ -39,7 +39,7 @@ flowchart TD
     F[Nginx Proxy Manager] -. optional access layer .-> E
 ```
 
-See [System Architecture](docs/04-system-architecture.md) for details.
+
 
 ## 4. Goals
 
