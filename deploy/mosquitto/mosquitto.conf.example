@@ -1,0 +1,12 @@
+# Sanitized authenticated MQTT template; not the original anonymous config.
+persistence true
+persistence_location /mosquitto/data/
+
+listener 1883 0.0.0.0
+allow_anonymous false
+password_file /mosquitto/config/password_file
+acl_file /mosquitto/config/acl
+
+# TLS is NOT configured in this example. Do not expose this plain MQTT
+# listener to untrusted networks. Implement TLS and ESP32 certificate
+# validation before Internet-facing production use.

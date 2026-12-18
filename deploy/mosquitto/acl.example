@@ -1,0 +1,8 @@
+# Example only. Adapt usernames and topic permissions to the deployment.
+# The device should only publish to its own topic.
+user esp32-02
+ topic write alerta/esp32-02
+
+# Telegraf needs to subscribe to the telemetry hierarchy.
+user telegraf
+ topic read alerta/#

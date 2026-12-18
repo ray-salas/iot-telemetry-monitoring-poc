@@ -1,0 +1,20 @@
+# Required: replace with the ID of the Google Cloud project you control.
+project_id = "YOUR_GCP_PROJECT_ID"
+
+# Required: public IPv4 address of the workstation/browser used for testing.
+# Keep /32 so only this single public IP is allowed.
+admin_source_cidr = "YOUR_PUBLIC_TEST_IP/32"
+
+# Optional: set this only when the ESP32 sends MQTT traffic from a known,
+# stable public egress IP. It can be the same as admin_source_cidr when both
+# devices use the same internet connection. Leave null to keep MQTT closed.
+mqtt_source_cidr = null
+
+# Defaults are shown for clarity; change only when needed.
+region            = "us-central1"
+zone              = "us-central1-a"
+network_name      = "default"
+instance_name     = "iot-telemetry-poc"
+machine_type      = "e2-medium"
+boot_disk_size_gb = 30
+mqtt_port         = 1883

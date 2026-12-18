@@ -1,0 +1,26 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/secrets.local.h
+**/password_file
+**/*.pem
+**/*.key
+**/*.p12
+
+# Local runtime data
+influxdb/data/
+grafana/data/
+mosquitto/data/
+mosquitto/log/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private working notes; do not publish
+/HANDOFF_FOR_NEXT_LLM.md
+/NEXT_LLM_PROMPT.md
