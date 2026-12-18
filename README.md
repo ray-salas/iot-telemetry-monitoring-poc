@@ -106,14 +106,14 @@ The current configuration is intended for controlled testing. The public reposit
 - A candidate dashboard screenshot was supplied separately, but it contains site and operational identifiers. It must not be published as-is. Any dashboard or mobile notification evidence must be reviewed, redacted, and approved for public release before adding it to `assets/`.
 - Twilio, TTS, outbound call routing, AWS Lambda, and long-distance call behavior are not part of the verified PoC in this repository yet.
 
-## 11. Next Steps
+## 11. Dashboard Preview
 
-1. Validate the sanitized configs against the actual deployment.
-2. Add a sanitized Grafana screenshot and describe what it proves.
-3. Add a synthetic MQTT payload and an end-to-end test procedure.
-4. Record exact hardware models and calibration assumptions.
-5. Harden MQTT with authentication, ACLs, TLS, and network restrictions.
-6. Consider Kubernetes only as a separately implemented and tested extension.
+The following screenshot shows the Grafana dashboard used to visualize telemetry collected by the IoT monitoring pipeline.
+
+It provides a visual representation of the monitoring interface and the telemetry data available through the PoC.
+<img width="696" height="629" alt="Dashboard" src="https://github.com/user-attachments/assets/f9c3152b-837b-45ae-812b-8c4bdc22974c" />
+
+**Note:** This is a proof-of-concept demonstration, not a production monitoring platform. The screenshot has been sanitized to remove sensitive information.
 
 ## 12. Infrastructure as Code (Google Cloud)
 
