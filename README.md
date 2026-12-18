@@ -111,7 +111,7 @@ The current configuration is intended for controlled testing. The public reposit
 The following screenshot shows the Grafana dashboard used to visualize telemetry collected by the IoT monitoring pipeline.
 
 It provides a visual representation of the monitoring interface and the telemetry data available through the PoC.
-<img width="696" height="629" alt="Dashboard" src="https://github.com/user-attachments/assets/f9c3152b-837b-45ae-812b-8c4bdc22974c" />
+<img width="174" height=" 174" alt="Dashboard" src="https://github.com/user-attachments/assets/f9c3152b-837b-45ae-812b-8c4bdc22974c" />
 
 **Note:** This is a proof-of-concept demonstration, not a production monitoring platform. The screenshot has been sanitized to remove sensitive information.
 
