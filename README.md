@@ -87,7 +87,7 @@ This status reflects information provided by the project owner; it has not been 
 
 ## 8. Getting Started
 
-The files under `deploy/` are **sanitized templates**, not a verified drop-in replacement for the original runtime configuration. Review `docs/06-deployment-guide.md` and `docs/08-security-considerations.md` before running them. Create local credentials from `.env.example`; do not commit them.
+The files under `deploy/` are **sanitized templates**, not a verified drop-in replacement for the original runtime configuration. Create local credentials from `.env.example`; do not commit them.
 
 ## 9. Scope and Disclaimer
 
